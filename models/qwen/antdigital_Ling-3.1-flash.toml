@@ -15,6 +15,6 @@ supports_reasoning = true
 tags = ["cost_effective"]
 
 [model.pricing]
-input_per_million = 0.2998
-output_per_million = 0.8994
-cached_per_million = 0.059962
+input_per_million = 0.075
+output_per_million = 0.2251
+cached_per_million = 0.015006

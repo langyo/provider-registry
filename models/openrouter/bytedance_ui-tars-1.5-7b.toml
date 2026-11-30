@@ -1,9 +1,9 @@
-# UI-TARS 7B 
+# UI-TARS 1.5 7B
 # Provider: openrouter
 
 [model]
 id = "bytedance/ui-tars-1.5-7b"
-name = "UI-TARS 7B "
+name = "UI-TARS 1.5 7B"
 provider_id = "openrouter"
 
 context_window = 128000
