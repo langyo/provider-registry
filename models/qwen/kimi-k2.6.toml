@@ -1,9 +1,9 @@
-# Moonshot Kimi K2.6
+# Kimi K2.6
 # Provider: qwen
 
 [model]
 id = "kimi-k2.6"
-name = "Moonshot Kimi K2.6"
+name = "Kimi K2.6"
 provider_id = "qwen"
 
 context_window = 262144
