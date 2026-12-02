@@ -45,6 +45,14 @@ output_per_million = 5.28
 cached_per_million = 0.336
 
 [[entrypoint.models]]
+id = "glm-5.4"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 4.4
+cached_per_million = 0.26
+
+[[entrypoint.models]]
 id = "glm-5-turbo"
 
 [entrypoint.models.pricing]
@@ -145,9 +153,6 @@ id = "glm-5.2-highspeed"
 
 [[entrypoint.models]]
 id = "glm-5.3-highspeed"
-
-[[entrypoint.models]]
-id = "glm-5.4"
 
 [[entrypoint.models]]
 id = "glm-4.5"

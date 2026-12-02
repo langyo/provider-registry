@@ -1,13 +1,13 @@
-# DeepSeek V3.2 Exp
+# DeepSeek-V3.2-Exp
 # Provider: openrouter
 
 [model]
 id = "deepseek/deepseek-v3.2-exp"
-name = "DeepSeek V3.2 Exp"
+name = "DeepSeek-V3.2-Exp"
 provider_id = "openrouter"
 
 context_window = 163840
-max_output_tokens = 147456
+max_output_tokens = 163840
 supports_vision = false
 supports_function_calling = true
 supports_streaming = true

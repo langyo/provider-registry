@@ -6,7 +6,7 @@ id = "glm-5v-turbo"
 name = "GLM-5V-Turbo"
 provider_id = "zhipu_glm"
 
-context_window = 200000
+context_window = 202752
 max_output_tokens = 131072
 supports_vision = true
 supports_function_calling = true
