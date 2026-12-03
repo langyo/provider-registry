@@ -1,9 +1,9 @@
-# Solar Mini 4.5
+# Solar Mini 4.5 (Preview)
 # Provider: openrouter
 
 [model]
 id = "upstage/solar-mini-4-5"
-name = "Solar Mini 4.5"
+name = "Solar Mini 4.5 (Preview)"
 provider_id = "openrouter"
 
 context_window = 524288
