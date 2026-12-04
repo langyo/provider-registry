@@ -29,7 +29,7 @@ ru = "Fireworks AI"
 [entrypoint.defaults]
 deep = "accounts/fireworks/routers/glm-5p1-fast"
 normal = "accounts/fireworks/routers/glm-5p2-fast"
-basic = "accounts/fireworks/models/glm-5p3-flash"
+basic = "accounts/fireworks/routers/glm-5p3-flash-us"
 
 [entrypoint.defaults.max_concurrent]
 deep = 1
@@ -107,6 +107,14 @@ id = "accounts/fireworks/routers/glm-5p3-spot"
 input_per_million = 0.7
 output_per_million = 2.2
 cached_per_million = 0.13
+
+[[entrypoint.models]]
+id = "accounts/fireworks/routers/glm-5p3-flash-us"
+
+[entrypoint.models.pricing]
+input_per_million = 0.225
+output_per_million = 0.75
+cached_per_million = 0.045
 
 [[entrypoint.models]]
 id = "accounts/fireworks/models/glm-5p3-flash"
@@ -422,14 +430,6 @@ cached_per_million = 0.03
 
 [[entrypoint.models]]
 id = "accounts/fireworks/routers/minimax-latest"
-
-[entrypoint.models.pricing]
-input_per_million = 0.3
-output_per_million = 1.2
-cached_per_million = 0.06
-
-[[entrypoint.models]]
-id = "accounts/fireworks/models/minimax-m3"
 
 [entrypoint.models.pricing]
 input_per_million = 0.3
