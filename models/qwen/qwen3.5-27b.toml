@@ -12,11 +12,11 @@ supports_vision = true
 supports_function_calling = true
 supports_streaming = true
 supports_reasoning = true
-tags = []
+tags = ["deprecated"]
 
 [model.pricing]
-input_per_million = 0.3
-output_per_million = 2.4
+input_per_million = 0.0898
+output_per_million = 0.7186
 
 [model.score]
 value = 22.9
