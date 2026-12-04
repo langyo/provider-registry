@@ -7,7 +7,7 @@ name = "MiniMax-M3.1-Flash"
 provider_id = "openrouter"
 
 context_window = 1048576
-max_output_tokens = 131072
+max_output_tokens = 524288
 supports_vision = true
 supports_function_calling = true
 supports_streaming = true
@@ -15,6 +15,6 @@ supports_reasoning = true
 tags = ["cost_effective"]
 
 [model.pricing]
-input_per_million = 0.11
-output_per_million = 0.44
-cached_per_million = 0.011
+input_per_million = 0.075
+output_per_million = 0.3
+cached_per_million = 0.0075

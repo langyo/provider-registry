@@ -18,3 +18,7 @@ tags = ["flagship"]
 input_per_million = 1.1952
 output_per_million = 4.1831
 cached_per_million = 0.29879
+
+[model.score]
+value = 42.0
+source = "artificial_analysis"

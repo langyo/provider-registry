@@ -183,6 +183,14 @@ output_per_million = 4.05
 cached_per_million = 0.17
 
 [[entrypoint.models]]
+id = "stepfun-ai/Step-5"
+
+[entrypoint.models.pricing]
+input_per_million = 1.0
+output_per_million = 2.7
+cached_per_million = 0.1
+
+[[entrypoint.models]]
 id = "moonshotai/Kimi-K2.7-Code"
 
 [entrypoint.models.pricing]
@@ -408,11 +416,3 @@ id = "essentialai/Rnj-1-Instruct"
 [entrypoint.models.pricing]
 input_per_million = 0.15
 output_per_million = 0.15
-
-[[entrypoint.models]]
-id = "deepseek-ai/DeepSeek-V4-Flash-0731"
-
-[entrypoint.models.pricing]
-input_per_million = 0.14
-output_per_million = 0.28
-cached_per_million = 0.03

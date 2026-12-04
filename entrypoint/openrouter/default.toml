@@ -162,6 +162,14 @@ output_per_million = 0.5
 cached_per_million = 0.03
 
 [[entrypoint.models]]
+id = "z-ai/glm-5.3-flash:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.08
+output_per_million = 0.5
+cached_per_million = 0.012
+
+[[entrypoint.models]]
 id = "z-ai/glm-5.3"
 
 [entrypoint.models.pricing]
@@ -419,11 +427,3 @@ id = "openai/gpt-4o-2024-05-13"
 [entrypoint.models.pricing]
 input_per_million = 5.0
 output_per_million = 15.0
-
-[[entrypoint.models]]
-id = "openai/gpt-5.5"
-
-[entrypoint.models.pricing]
-input_per_million = 5.0
-output_per_million = 30.0
-cached_per_million = 0.5
