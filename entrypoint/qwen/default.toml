@@ -29,7 +29,7 @@ ru = "Qwen (Китай Разовая оплата)"
 [entrypoint.defaults]
 deep = "glm-5.3-prime"
 normal = "glm-5"
-basic = "ZHIPU/GLM-5.3-Flash"
+basic = "ZHIPU/GLM-5.3-FlashX"
 
 [entrypoint.defaults.max_concurrent]
 deep = 1
@@ -69,6 +69,14 @@ output_per_million = 4.4
 cached_per_million = 0.26
 
 [[entrypoint.models]]
+id = "glm-5.4"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 4.4
+cached_per_million = 0.28
+
+[[entrypoint.models]]
 id = "ZHIPU/GLM-5.4"
 
 [entrypoint.models.pricing]
@@ -91,6 +99,14 @@ id = "glm-5.1"
 input_per_million = 0.825
 output_per_million = 3.301
 cached_per_million = 0.165
+
+[[entrypoint.models]]
+id = "ZHIPU/GLM-5.3-FlashX"
+
+[entrypoint.models.pricing]
+input_per_million = 0.2994
+output_per_million = 1.0478
+cached_per_million = 0.085321
 
 [[entrypoint.models]]
 id = "ZHIPU/GLM-5.3-Flash"
@@ -236,6 +252,14 @@ output_per_million = 6.0
 cached_per_million = 0.25
 
 [[entrypoint.models]]
+id = "kimi/kimi-k3.1-pro"
+
+[entrypoint.models.pricing]
+input_per_million = 1.9459
+output_per_million = 10.1787
+cached_per_million = 0.194592
+
+[[entrypoint.models]]
 id = "deepseek-v4-pro"
 
 [entrypoint.models.pricing]
@@ -303,6 +327,14 @@ input_per_million = 1.147
 output_per_million = 4.588
 
 [[entrypoint.models]]
+id = "stepfun/step-5"
+
+[entrypoint.models.pricing]
+input_per_million = 1.0478
+output_per_million = 2.9937
+cached_per_million = 0.104781
+
+[[entrypoint.models]]
 id = "kimi-k2.6"
 
 [entrypoint.models.pricing]
@@ -331,6 +363,14 @@ id = "qwen3-max-thinking"
 [entrypoint.models.pricing]
 input_per_million = 0.78
 output_per_million = 3.9
+
+[[entrypoint.models]]
+id = "MiniMax/MiniMax-M4"
+
+[entrypoint.models.pricing]
+input_per_million = 0.7484
+output_per_million = 2.9937
+cached_per_million = 0.044906
 
 [[entrypoint.models]]
 id = "qwen2-5-32b-instruct"
@@ -376,38 +416,3 @@ id = "deepseek-r1"
 [entrypoint.models.pricing]
 input_per_million = 0.574
 output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "deepseek-r1-0528"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "deepseek-v3-1"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 1.721
-
-[[entrypoint.models]]
-id = "moonshot-kimi-k2-instruct"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "kimi-k2-thinking"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "qwen-math-plus"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 1.721
