@@ -18,3 +18,7 @@ tags = []
 input_per_million = 0.06
 output_per_million = 0.36
 cached_per_million = 0.003
+
+[model.score]
+value = 25.0
+source = "artificial_analysis"
