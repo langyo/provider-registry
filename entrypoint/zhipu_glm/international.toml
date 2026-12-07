@@ -125,14 +125,6 @@ output_per_million = 1.25
 cached_per_million = 0.061
 
 [[entrypoint.models]]
-id = "glm-5.3-flash"
-
-[entrypoint.models.pricing]
-input_per_million = 0.15
-output_per_million = 0.5
-cached_per_million = 0.03
-
-[[entrypoint.models]]
 id = "glm-5.3-flash:tee"
 
 [entrypoint.models.pricing]
@@ -147,6 +139,14 @@ id = "glm-5.3"
 input_per_million = 0.07
 output_per_million = 1.4
 cached_per_million = 0.0689
+
+[[entrypoint.models]]
+id = "glm-5.3-flash"
+
+[entrypoint.models.pricing]
+input_per_million = 0.04
+output_per_million = 0.08
+cached_per_million = 0.03
 
 [[entrypoint.models]]
 id = "glm-5.3-flash:batch"
