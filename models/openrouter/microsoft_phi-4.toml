@@ -1,13 +1,13 @@
-# Phi 4
+# Phi-4
 # Provider: openrouter
 
 [model]
 id = "microsoft/phi-4"
-name = "Phi 4"
+name = "Phi-4"
 provider_id = "openrouter"
 
 context_window = 16384
-max_output_tokens = 14745
+max_output_tokens = 16384
 supports_vision = false
 supports_function_calling = false
 supports_streaming = true

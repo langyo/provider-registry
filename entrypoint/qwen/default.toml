@@ -260,6 +260,14 @@ output_per_million = 10.1787
 cached_per_million = 0.194592
 
 [[entrypoint.models]]
+id = "vanchin/deepseek-v4-pro"
+
+[entrypoint.models.pricing]
+input_per_million = 1.7962
+output_per_million = 3.5925
+cached_per_million = 0.149686
+
+[[entrypoint.models]]
 id = "deepseek-v4-pro"
 
 [entrypoint.models.pricing]
@@ -278,9 +286,9 @@ cached_per_million = 0.32
 id = "qwen4-max"
 
 [entrypoint.models.pricing]
-input_per_million = 1.5
-output_per_million = 4.5
-cached_per_million = 0.075
+input_per_million = 1.413
+output_per_million = 4.24
+cached_per_million = 0.071
 
 [[entrypoint.models]]
 id = "qwen2-5-72b-instruct"
@@ -295,6 +303,13 @@ id = "qwen3.5-omni-plus"
 [entrypoint.models.pricing]
 input_per_million = 1.4
 output_per_million = 8.3
+
+[[entrypoint.models]]
+id = "vanchin/deepseek-v4-pro-0813"
+
+[entrypoint.models.pricing]
+input_per_million = 1.3472
+output_per_million = 4.0415
 
 [[entrypoint.models]]
 id = "mindlab/macaron-v1.1-coding-venti"
@@ -401,18 +416,3 @@ id = "qwen3.5-397b-a17b"
 input_per_million = 0.6
 output_per_million = 3.6
 cached_per_million = 0.3
-
-[[entrypoint.models]]
-id = "qwen3.6-27b"
-
-[entrypoint.models.pricing]
-input_per_million = 0.6
-output_per_million = 3.6
-cached_per_million = 0.025
-
-[[entrypoint.models]]
-id = "deepseek-r1"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
