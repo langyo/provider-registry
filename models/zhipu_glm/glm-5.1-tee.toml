@@ -1,0 +1,24 @@
+# GLM 5.1 (TEE)
+# Provider: zhipu_glm
+
+[model]
+id = "glm-5.1:tee"
+name = "GLM 5.1 (TEE)"
+provider_id = "zhipu_glm"
+
+context_window = 202752
+max_output_tokens = 16384
+supports_vision = false
+supports_function_calling = true
+supports_streaming = true
+supports_reasoning = false
+tags = ["flagship"]
+
+[model.pricing]
+input_per_million = 0.85
+output_per_million = 2.75
+cached_per_million = 0.085
+
+[model.score]
+value = 53.87
+source = "design_arena"
