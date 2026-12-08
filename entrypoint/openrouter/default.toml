@@ -122,12 +122,28 @@ output_per_million = 3.2
 cached_per_million = 0.2
 
 [[entrypoint.models]]
+id = "z-ai/glm-5.1:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.85
+output_per_million = 2.75
+cached_per_million = 0.085
+
+[[entrypoint.models]]
 id = "openai/gpt-5.4-mini"
 
 [entrypoint.models.pricing]
 input_per_million = 0.75
 output_per_million = 4.5
 cached_per_million = 0.075
+
+[[entrypoint.models]]
+id = "z-ai/glm-5.2:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.55
+output_per_million = 1.75
+cached_per_million = 0.055
 
 [[entrypoint.models]]
 id = "z-ai/glm-5.3-flashx"
@@ -173,7 +189,7 @@ cached_per_million = 0.0689
 id = "z-ai/glm-5.3-flash"
 
 [entrypoint.models.pricing]
-input_per_million = 0.0356
+input_per_million = 0.0399
 output_per_million = 0.0784
 cached_per_million = 0.03
 
@@ -412,18 +428,3 @@ id = "sakana/fugu-ultra-v2"
 input_per_million = 5.0
 output_per_million = 30.0
 cached_per_million = 0.5
-
-[[entrypoint.models]]
-id = "openai/gpt-chat-latest"
-
-[entrypoint.models.pricing]
-input_per_million = 5.0
-output_per_million = 30.0
-cached_per_million = 0.5
-
-[[entrypoint.models]]
-id = "openai/gpt-4o-2024-05-13"
-
-[entrypoint.models.pricing]
-input_per_million = 5.0
-output_per_million = 15.0
