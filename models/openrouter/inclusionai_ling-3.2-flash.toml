@@ -6,7 +6,7 @@ id = "inclusionai/ling-3.2-flash"
 name = "Ling 3.2 Flash"
 provider_id = "openrouter"
 
-context_window = 262144
+context_window = 1048576
 max_output_tokens = 32768
 supports_vision = true
 supports_function_calling = true
