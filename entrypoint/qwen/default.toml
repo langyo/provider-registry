@@ -40,8 +40,9 @@ basic = 2
 id = "glm-5.3-prime"
 
 [entrypoint.models.pricing]
-input_per_million = 2.3955
-output_per_million = 8.3841
+input_per_million = 2.8
+output_per_million = 8.8
+cached_per_million = 0.56
 
 [[entrypoint.models]]
 id = "ZHIPU/GLM-5.2"
@@ -52,36 +53,36 @@ output_per_million = 4.4
 cached_per_million = 0.26
 
 [[entrypoint.models]]
+id = "glm-5.2"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 4.4
+cached_per_million = 0.28
+
+[[entrypoint.models]]
+id = "ZHIPU/GLM-5.3"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 4.4
+cached_per_million = 0.26
+
+[[entrypoint.models]]
+id = "glm-5.4"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 4.4
+cached_per_million = 0.28
+
+[[entrypoint.models]]
 id = "ZHIPU/GLM-5.4"
 
 [entrypoint.models.pricing]
 input_per_million = 1.1988
 output_per_million = 4.1957
 cached_per_million = 0.299694
-
-[[entrypoint.models]]
-id = "ZHIPU/GLM-5.3"
-
-[entrypoint.models.pricing]
-input_per_million = 1.1975
-output_per_million = 4.1912
-cached_per_million = 0.299373
-
-[[entrypoint.models]]
-id = "glm-5.4"
-
-[entrypoint.models.pricing]
-input_per_million = 1.1967
-output_per_million = 4.1885
-cached_per_million = 0.29918
-
-[[entrypoint.models]]
-id = "glm-5.2"
-
-[entrypoint.models.pricing]
-input_per_million = 1.1
-output_per_million = 3.851
-cached_per_million = 0.275
 
 [[entrypoint.models]]
 id = "glm-5.3"
@@ -141,6 +142,14 @@ output_per_million = 8.9888
 cached_per_million = 0.037453
 
 [[entrypoint.models]]
+id = "kimi-k3.1-pro-prime"
+
+[entrypoint.models.pricing]
+input_per_million = 4.0
+output_per_million = 20.0
+cached_per_million = 0.2
+
+[[entrypoint.models]]
 id = "qwen3.8-max-prime"
 
 [entrypoint.models.pricing]
@@ -157,28 +166,20 @@ output_per_million = 20.3746
 cached_per_million = 0.194757
 
 [[entrypoint.models]]
-id = "kimi-k3.1-pro-prime"
+id = "kimi-k3"
 
 [entrypoint.models.pricing]
-input_per_million = 3.8926
-output_per_million = 20.3614
-cached_per_million = 0.194631
+input_per_million = 3.0
+output_per_million = 15.0
+cached_per_million = 0.3
 
 [[entrypoint.models]]
 id = "kimi/kimi-k3"
 
 [entrypoint.models.pricing]
-input_per_million = 2.9937
-output_per_million = 14.9686
-cached_per_million = 0.299373
-
-[[entrypoint.models]]
-id = "kimi-k3"
-
-[entrypoint.models.pricing]
-input_per_million = 2.827
-output_per_million = 14.133
-cached_per_million = 0.283
+input_per_million = 3.0
+output_per_million = 15.0
+cached_per_million = 0.3
 
 [[entrypoint.models]]
 id = "qwen2-5-vl-72b-instruct"
@@ -186,6 +187,21 @@ id = "qwen2-5-vl-72b-instruct"
 [entrypoint.models.pricing]
 input_per_million = 2.8
 output_per_million = 8.4
+
+[[entrypoint.models]]
+id = "qwen3.7-max"
+
+[entrypoint.models.pricing]
+input_per_million = 2.5
+output_per_million = 7.5
+cached_per_million = 0.5
+
+[[entrypoint.models]]
+id = "qwen-mt-plus"
+
+[entrypoint.models.pricing]
+input_per_million = 2.46
+output_per_million = 7.37
 
 [[entrypoint.models]]
 id = "mindlab/macaron-v1.1-venti-pro"
@@ -212,7 +228,7 @@ output_per_million = 6.0
 cached_per_million = 0.25
 
 [[entrypoint.models]]
-id = "qwen3.8-max-0902"
+id = "qwen3.8-max"
 
 [entrypoint.models.pricing]
 input_per_million = 2.0
@@ -220,12 +236,12 @@ output_per_million = 6.0
 cached_per_million = 0.25
 
 [[entrypoint.models]]
-id = "kimi-k3.1-pro"
+id = "qwen3.8-max-0902"
 
 [entrypoint.models.pricing]
-input_per_million = 1.9463
-output_per_million = 10.1807
-cached_per_million = 0.194631
+input_per_million = 2.0
+output_per_million = 6.0
+cached_per_million = 0.25
 
 [[entrypoint.models]]
 id = "kimi/kimi-k3.1-pro"
@@ -236,20 +252,20 @@ output_per_million = 10.1787
 cached_per_million = 0.194592
 
 [[entrypoint.models]]
+id = "kimi-k3.1-pro"
+
+[entrypoint.models.pricing]
+input_per_million = 1.837
+output_per_million = 9.611
+cached_per_million = 0.184
+
+[[entrypoint.models]]
 id = "vanchin/deepseek-v4-pro"
 
 [entrypoint.models.pricing]
 input_per_million = 1.7962
 output_per_million = 3.5925
 cached_per_million = 0.149686
-
-[[entrypoint.models]]
-id = "qwen3.8-max"
-
-[entrypoint.models.pricing]
-input_per_million = 1.7774
-output_per_million = 5.3323
-cached_per_million = 0.22218
 
 [[entrypoint.models]]
 id = "deepseek-v4-pro"
@@ -259,20 +275,20 @@ input_per_million = 1.65
 output_per_million = 3.301
 
 [[entrypoint.models]]
-id = "qwen3.7-max"
+id = "qwen-max"
 
 [entrypoint.models.pricing]
-input_per_million = 1.65
-output_per_million = 4.951
-cached_per_million = 0.33
+input_per_million = 1.6
+output_per_million = 6.4
+cached_per_million = 0.32
 
 [[entrypoint.models]]
 id = "qwen4-max"
 
 [entrypoint.models.pricing]
-input_per_million = 1.4972
-output_per_million = 4.4915
-cached_per_million = 0.074858
+input_per_million = 1.413
+output_per_million = 4.24
+cached_per_million = 0.071
 
 [[entrypoint.models]]
 id = "qwen2-5-72b-instruct"
@@ -280,6 +296,13 @@ id = "qwen2-5-72b-instruct"
 [entrypoint.models.pricing]
 input_per_million = 1.4
 output_per_million = 5.6
+
+[[entrypoint.models]]
+id = "qwen3.5-omni-plus"
+
+[entrypoint.models.pricing]
+input_per_million = 1.4
+output_per_million = 8.3
 
 [[entrypoint.models]]
 id = "vanchin/deepseek-v4-pro-0813"
@@ -317,13 +340,6 @@ id = "qvq-max"
 [entrypoint.models.pricing]
 input_per_million = 1.147
 output_per_million = 4.588
-
-[[entrypoint.models]]
-id = "qwen3.5-omni-plus"
-
-[entrypoint.models.pricing]
-input_per_million = 1.0478
-output_per_million = 5.9875
 
 [[entrypoint.models]]
 id = "stepfun/step-5"
@@ -394,22 +410,9 @@ output_per_million = 3.0
 cached_per_million = 0.1
 
 [[entrypoint.models]]
-id = "deepseek-r1"
+id = "qwen3.5-397b-a17b"
 
 [entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "deepseek-r1-0528"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 2.294
-
-[[entrypoint.models]]
-id = "deepseek-v3-1"
-
-[entrypoint.models.pricing]
-input_per_million = 0.574
-output_per_million = 1.721
+input_per_million = 0.6
+output_per_million = 3.6
+cached_per_million = 0.22
