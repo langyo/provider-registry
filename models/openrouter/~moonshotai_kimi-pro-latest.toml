@@ -16,5 +16,5 @@ tags = []
 
 [model.pricing]
 input_per_million = 0.2403
-output_per_million = 8.1523
+output_per_million = 24.46
 cached_per_million = 0.2
