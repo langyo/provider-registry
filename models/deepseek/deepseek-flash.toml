@@ -1,9 +1,9 @@
-# DeepSeek V4.1 Flash 1017
+# DeepSeek V4.1 Flash 1214
 # Provider: deepseek
 
 [model]
 id = "deepseek-flash"
-name = "DeepSeek V4.1 Flash 1017"
+name = "DeepSeek V4.1 Flash 1214"
 provider_id = "deepseek"
 
 context_window = 1048576
