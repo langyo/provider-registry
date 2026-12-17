@@ -15,6 +15,6 @@ supports_reasoning = true
 tags = ["vision"]
 
 [model.pricing]
-input_per_million = 0.6238
-output_per_million = 1.5086
-cached_per_million = 0.22
+input_per_million = 0.8882
+output_per_million = 1.5082
+cached_per_million = 0.2
