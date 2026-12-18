@@ -1,9 +1,9 @@
-# Ultramarine 1 Flash
+# Ultramarine 1 Flash (legacy -us ID)
 # Provider: fireworks
 
 [model]
 id = "accounts/fireworks/models/ultramarine-1-flash-us"
-name = "Ultramarine 1 Flash"
+name = "Ultramarine 1 Flash (legacy -us ID)"
 provider_id = "fireworks"
 
 context_window = 1048576
