@@ -349,6 +349,14 @@ output_per_million = 0.75
 cached_per_million = 0.025
 
 [[entrypoint.models]]
+id = "mistral-5-flash"
+
+[entrypoint.models.pricing]
+input_per_million = 0.21
+output_per_million = 0.6
+cached_per_million = 0.025
+
+[[entrypoint.models]]
 id = "ministral-14b-2512"
 
 [entrypoint.models.pricing]
@@ -410,12 +418,4 @@ id = "mistral-small-2603"
 [entrypoint.models.pricing]
 input_per_million = 0.15
 output_per_million = 0.6
-cached_per_million = 0.015
-
-[[entrypoint.models]]
-id = "codestral-2508:batch"
-
-[entrypoint.models.pricing]
-input_per_million = 0.15
-output_per_million = 0.45
 cached_per_million = 0.015

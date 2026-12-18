@@ -352,6 +352,14 @@ output_per_million = 0.75
 cached_per_million = 0.0125
 
 [[entrypoint.models]]
+id = "gemma-4-31b-it:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.12
+output_per_million = 0.37
+cached_per_million = 0.0708
+
+[[entrypoint.models]]
 id = "gemini-3.1-flash-lite-image:batch"
 
 [entrypoint.models.pricing]
@@ -384,27 +392,11 @@ output_per_million = 0.4
 cached_per_million = 0.01
 
 [[entrypoint.models]]
-id = "gemma-4-31b-it:tee"
-
-[entrypoint.models.pricing]
-input_per_million = 0.1
-output_per_million = 0.3
-cached_per_million = 0.0566
-
-[[entrypoint.models]]
 id = "gemma-3-27b-it"
 
 [entrypoint.models.pricing]
 input_per_million = 0.08
 output_per_million = 0.16
-
-[[entrypoint.models]]
-id = "gemma-4-26b-a4b-it"
-
-[entrypoint.models.pricing]
-input_per_million = 0.08
-output_per_million = 0.23
-cached_per_million = 0.0382
 
 [[entrypoint.models]]
 id = "gemini-2.0-flash-lite"
@@ -419,3 +411,10 @@ id = "gemini-2.0-flash-lite-001"
 [entrypoint.models.pricing]
 input_per_million = 0.07
 output_per_million = 0.3
+
+[[entrypoint.models]]
+id = "gemma-3n-e4b-it"
+
+[entrypoint.models.pricing]
+input_per_million = 0.06
+output_per_million = 0.12

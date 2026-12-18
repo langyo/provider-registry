@@ -1,0 +1,24 @@
+# DeepSeek V4.1 Flash 1214 (TEE)
+# Provider: deepseek
+
+[model]
+id = "deepseek-v4.1-flash-1214:tee"
+name = "DeepSeek V4.1 Flash 1214 (TEE)"
+provider_id = "deepseek"
+
+context_window = 1048576
+max_output_tokens = 16384
+supports_vision = true
+supports_function_calling = true
+supports_streaming = true
+supports_reasoning = false
+tags = ["vision", "cost_effective"]
+
+[model.pricing]
+input_per_million = 0.6
+output_per_million = 1.45
+cached_per_million = 0.01
+
+[model.score]
+value = 74.45
+source = "design_arena"
