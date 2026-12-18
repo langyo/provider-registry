@@ -18,3 +18,7 @@ tags = ["cost_effective"]
 input_per_million = 0.1
 output_per_million = 0.3
 cached_per_million = 0.0125
+
+[model.score]
+value = 40.0
+source = "artificial_analysis"
