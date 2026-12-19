@@ -182,14 +182,6 @@ output_per_million = 0.6
 cached_per_million = 0.003
 
 [[entrypoint.models]]
-id = "deepseek-v4.1-flash-1214"
-
-[entrypoint.models.pricing]
-input_per_million = 0.15
-output_per_million = 0.6
-cached_per_million = 0.003
-
-[[entrypoint.models]]
 id = "deepseek-reasoner"
 
 [entrypoint.models.pricing]
@@ -259,3 +251,11 @@ id = "deepseek-v4.1-flash-1017:batch"
 input_per_million = 0.04
 output_per_million = 0.15
 cached_per_million = 0.0029
+
+[[entrypoint.models]]
+id = "deepseek-v4.1-flash-1214"
+
+[entrypoint.models.pricing]
+input_per_million = 0.02
+output_per_million = 0.1
+cached_per_million = 0.0006
