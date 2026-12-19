@@ -1,0 +1,24 @@
+# Kimi K3 (TEE)
+# Provider: moonshot
+
+[model]
+id = "kimi-k3:tee"
+name = "Kimi K3 (TEE)"
+provider_id = "moonshot"
+
+context_window = 1048576
+max_output_tokens = 16384
+supports_vision = true
+supports_function_calling = true
+supports_streaming = true
+supports_reasoning = false
+tags = []
+
+[model.pricing]
+input_per_million = 1.85
+output_per_million = 9.5
+cached_per_million = 0.14
+
+[model.score]
+value = 60.94
+source = "design_arena"
