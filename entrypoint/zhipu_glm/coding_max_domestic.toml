@@ -29,7 +29,7 @@ ru = "GLM Китай План Coding Max"
 
 [entrypoint.defaults]
 deep = "glm-5.3"
-normal = "glm-5.1:tee"
+normal = "glm-5.3-prime"
 
 [entrypoint.defaults.max_concurrent]
 deep = 1
@@ -45,9 +45,9 @@ output_per_million = 4.1831
 cached_per_million = 0.29879
 
 [[entrypoint.models]]
-id = "glm-5.1:tee"
+id = "glm-5.3-prime"
 
 [entrypoint.models.pricing]
-input_per_million = 1.25
-output_per_million = 4.0
-cached_per_million = 0.2
+input_per_million = 1.68
+output_per_million = 5.28
+cached_per_million = 0.336

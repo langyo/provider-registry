@@ -28,13 +28,21 @@ ru = "GLM Международный (Разовая оплата)"
 
 [entrypoint.defaults]
 deep = "glm-5.3"
-normal = "glm-5.3:batch"
+normal = "glm-5.3-prime"
 basic = "glm-5.3-flashx-legal"
 
 [entrypoint.defaults.max_concurrent]
 deep = 1
 normal = 1
 basic = 2
+
+[[entrypoint.models]]
+id = "glm-5.3:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 1.8
+output_per_million = 5.75
+cached_per_million = 0.45
 
 [[entrypoint.models]]
 id = "glm-5.3-prime"
