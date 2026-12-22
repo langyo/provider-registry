@@ -105,7 +105,7 @@ id = "gemini-3.5-flash"
 
 [entrypoint.models.pricing]
 input_per_million = 1.5
-output_per_million = 9.0
+output_per_million = 7.5
 cached_per_million = 0.15
 
 [[entrypoint.models]]
@@ -412,7 +412,8 @@ id = "gemma-3-27b-it"
 
 [entrypoint.models.pricing]
 input_per_million = 0.08
-output_per_million = 0.16
+output_per_million = 0.45
+cached_per_million = 0.04
 
 [[entrypoint.models]]
 id = "gemini-2.0-flash-lite"
