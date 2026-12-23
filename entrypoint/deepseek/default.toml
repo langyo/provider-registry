@@ -37,6 +37,14 @@ normal = 1
 basic = 2
 
 [[entrypoint.models]]
+id = "deepseek-v4-pro-0813"
+
+[entrypoint.models.pricing]
+input_per_million = 1.32
+output_per_million = 3.96
+cached_per_million = 0.044
+
+[[entrypoint.models]]
 id = "deepseek-r1-distill-llama-70b"
 
 [entrypoint.models.pricing]
@@ -52,14 +60,6 @@ output_per_million = 2.5
 
 [[entrypoint.models]]
 id = "deepseek-v4-pro"
-
-[entrypoint.models.pricing]
-input_per_million = 0.66
-output_per_million = 1.98
-cached_per_million = 0.022
-
-[[entrypoint.models]]
-id = "deepseek-v4-pro-0813"
 
 [entrypoint.models.pricing]
 input_per_million = 0.66
@@ -100,6 +100,14 @@ cached_per_million = 0.2
 
 [[entrypoint.models]]
 id = "deepseek-v4.1-flash-1017:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.3
+output_per_million = 1.2
+cached_per_million = 0.006
+
+[[entrypoint.models]]
+id = "deepseek-v4.1-flash-1214"
 
 [entrypoint.models.pricing]
 input_per_million = 0.3
@@ -182,14 +190,6 @@ output_per_million = 0.6
 cached_per_million = 0.003
 
 [[entrypoint.models]]
-id = "deepseek-v4.1-flash-1214"
-
-[entrypoint.models.pricing]
-input_per_million = 0.15
-output_per_million = 0.6
-cached_per_million = 0.003
-
-[[entrypoint.models]]
 id = "deepseek-reasoner"
 
 [entrypoint.models.pricing]
@@ -257,6 +257,6 @@ cached_per_million = 0.0029
 id = "deepseek-v4.1-flash-1214:batch"
 
 [entrypoint.models.pricing]
-input_per_million = 0.04
-output_per_million = 0.17
-cached_per_million = 0.002
+input_per_million = 0.03
+output_per_million = 0.13
+cached_per_million = 0.001
