@@ -339,13 +339,6 @@ id = "gemini-embedding-2"
 input_per_million = 0.2
 
 [[entrypoint.models]]
-id = "gemma-4-31b-it"
-
-[entrypoint.models.pricing]
-input_per_million = 0.2
-output_per_million = 0.4
-
-[[entrypoint.models]]
 id = "gemini-2.5-flash:batch"
 
 [entrypoint.models.pricing]
@@ -421,3 +414,10 @@ id = "gemma-3-27b-it"
 [entrypoint.models.pricing]
 input_per_million = 0.08
 output_per_million = 0.16
+
+[[entrypoint.models]]
+id = "gemini-2.0-flash-lite"
+
+[entrypoint.models.pricing]
+input_per_million = 0.075
+output_per_million = 0.3
