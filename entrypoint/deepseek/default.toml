@@ -37,6 +37,14 @@ normal = 1
 basic = 2
 
 [[entrypoint.models]]
+id = "deepseek-v3.2:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 1.42
+output_per_million = 4.7
+cached_per_million = 0.2982
+
+[[entrypoint.models]]
 id = "deepseek-v4-pro-0813"
 
 [entrypoint.models.pricing]
@@ -91,6 +99,14 @@ output_per_million = 1.2
 cached_per_million = 0.2
 
 [[entrypoint.models]]
+id = "deepseek-v4.1-flash-1017:tee"
+
+[entrypoint.models.pricing]
+input_per_million = 0.3
+output_per_million = 1.2
+cached_per_million = 0.006
+
+[[entrypoint.models]]
 id = "deepseek-r1-distill-qwen-32b"
 
 [entrypoint.models.pricing]
@@ -127,14 +143,6 @@ output_per_million = 0.38
 cached_per_million = 0.13
 
 [[entrypoint.models]]
-id = "deepseek-v3.2:tee"
-
-[entrypoint.models.pricing]
-input_per_million = 0.26
-output_per_million = 0.42
-cached_per_million = 0.13
-
-[[entrypoint.models]]
 id = "deepseek-chat-v3-0324"
 
 [entrypoint.models.pricing]
@@ -148,14 +156,6 @@ id = "deepseek-chat-v3.1"
 input_per_million = 0.25
 output_per_million = 0.95
 cached_per_million = 0.13
-
-[[entrypoint.models]]
-id = "deepseek-v4.1-flash-1017:tee"
-
-[entrypoint.models.pricing]
-input_per_million = 0.21
-output_per_million = 1.1
-cached_per_million = 0.0021
 
 [[entrypoint.models]]
 id = "deepseek-v4.1-flash-1214:tee"
@@ -242,8 +242,8 @@ id = "deepseek-v4.1-flash-1017"
 
 [entrypoint.models.pricing]
 input_per_million = 0.04
-output_per_million = 0.25
-cached_per_million = 0.0025
+output_per_million = 0.3
+cached_per_million = 0.0111
 
 [[entrypoint.models]]
 id = "deepseek-v4.1-flash-1017:batch"
@@ -254,17 +254,17 @@ output_per_million = 0.15
 cached_per_million = 0.0029
 
 [[entrypoint.models]]
-id = "deepseek-v4.1-flash-1214:batch"
-
-[entrypoint.models.pricing]
-input_per_million = 0.03
-output_per_million = 0.15
-cached_per_million = 0.001
-
-[[entrypoint.models]]
 id = "deepseek-v4.1-flash-1214"
 
 [entrypoint.models.pricing]
 input_per_million = 0.02
 output_per_million = 0.1
 cached_per_million = 0.018
+
+[[entrypoint.models]]
+id = "deepseek-v4.1-flash-1214:batch"
+
+[entrypoint.models.pricing]
+input_per_million = 0.02
+output_per_million = 0.14
+cached_per_million = 0.001

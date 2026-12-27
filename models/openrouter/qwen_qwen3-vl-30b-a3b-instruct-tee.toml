@@ -7,7 +7,7 @@ name = "Qwen3 VL 30B A3B Instruct (TEE)"
 provider_id = "openrouter"
 
 context_window = 262144
-max_output_tokens = 65536
+max_output_tokens = 16384
 supports_vision = true
 supports_function_calling = true
 supports_streaming = true
