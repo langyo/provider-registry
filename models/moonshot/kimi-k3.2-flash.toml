@@ -7,11 +7,11 @@ name = "Kimi K3.2 Flash"
 provider_id = "moonshot"
 
 context_window = 1048576
-max_output_tokens = 16384
+max_output_tokens = 1048576
 supports_vision = true
 supports_function_calling = true
 supports_streaming = true
-supports_reasoning = false
+supports_reasoning = true
 tags = ["cost_effective"]
 
 [model.pricing]
