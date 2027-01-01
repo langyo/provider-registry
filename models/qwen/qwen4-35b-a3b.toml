@@ -15,9 +15,9 @@ supports_reasoning = true
 tags = []
 
 [model.pricing]
-input_per_million = 0.06
-output_per_million = 0.36
-cached_per_million = 0.003
+input_per_million = 0.0599
+output_per_million = 0.3596
+cached_per_million = 0.002997
 
 [model.score]
 value = 25.0
