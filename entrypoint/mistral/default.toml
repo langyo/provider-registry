@@ -166,6 +166,7 @@ id = "mistral-medium-3-5"
 [entrypoint.models.pricing]
 input_per_million = 1.5
 output_per_million = 7.5
+cached_per_million = 0.15
 
 [[entrypoint.models]]
 id = "mistral-medium-3-5:batch"
@@ -173,6 +174,7 @@ id = "mistral-medium-3-5:batch"
 [entrypoint.models.pricing]
 input_per_million = 0.75
 output_per_million = 3.75
+cached_per_million = 0.075
 
 [[entrypoint.models]]
 id = "mistral-large-latest"
